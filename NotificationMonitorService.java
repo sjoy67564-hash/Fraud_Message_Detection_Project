@@ -155,8 +155,10 @@ public class NotificationMonitorService extends NotificationListenerService {
         return pkg.contains("whatsapp") ||
                 pkg.contains("orca") ||
                 pkg.contains("facebook.katana") ||
+                pkg.contains("instagram") ||
                 pkg.contains("telegram") ||
-                pkg.contains("imo");
+                pkg.contains("imo") ||
+                pkg.contains("twitter");
     }
 
     private String extractIncomingMessage(Bundle extras) {
