@@ -188,8 +188,10 @@ public class NotificationMonitorService extends NotificationListenerService {
     private String getAppName(String pkg) {
         if (pkg.contains("whatsapp")) return "WhatsApp";
         if (pkg.contains("orca") || pkg.contains("facebook")) return "Messenger";
+        if (pkg.contains("instagram")) return "Instagram";
         if (pkg.contains("telegram")) return "Telegram";
         if (pkg.contains("imo")) return "imo";
+        if (pkg.contains("twitter")) return "X";
         return "Message";
     }
 
